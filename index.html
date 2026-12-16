@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yizhou Peng | Speech &amp; Language Research</title>
+<meta name="description" content="Yizhou Peng, PhD student and Research Engineer II at NTU Singapore. Research on expressive speech, full-duplex spoken dialogue and multilingual speech recognition.">
+<link rel="canonical" href="https://pengyizhou.github.io/">
+<meta property="og:title" content="Yizhou Peng · Speech &amp; Language Research">
+<meta property="og:description" content="Research, demos and publications on expressive speech, spoken dialogue and multilingual speech recognition at NTU Singapore.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://pengyizhou.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232750ea'/%3E%3Cpath d='M8 18v4m6-11v18m6-23v28m6-20v12m6-9v6' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Yizhou Peng","url":"https://pengyizhou.github.io/","jobTitle":"Research Engineer II","worksFor":{"@type":"CollegeOrUniversity","name":"Nanyang Technological University"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Xinjiang University"},"sameAs":["https://scholar.google.com/citations?user=UwxLEmwAAAAJ","https://orcid.org/0000-0002-5718-570X","https://www.linkedin.com/in/yizhou-peng-18425b202/","https://github.com/pengyizhou"]}
+</script>
+<script>
+try {
+  if (localStorage.theme === 'dark') document.documentElement.dataset.theme='dark';
+} catch {}
+</script>
+<style>
+:root{--bg:#fff;--ink:#131c36;--body:#43516b;--muted:#586782;--light:#f6f8fc;--line:#dfe6f0;--accent:#234fdb;--aqua:#078177;--glass:rgba(255,255,255,.93);--tint:#ebf0ff;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;color-scheme:light}
+[data-theme=dark]{--bg:#0f1524;--ink:#f0f3ff;--body:#c0cbe0;--muted:#a0afcb;--light:#151d30;--line:#2c374e;--accent:#90acff;--aqua:#56dcc6;--glass:rgba(15,21,36,.94);--tint:#232f4c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body,h1,h2,h3,p,figure{margin:0}
+body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit;color:inherit;border:0;background:none}
+button,select{cursor:pointer}
+button{padding:0}
+a,button{transition:color .18s,background-color .18s}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+svg{vertical-align:middle;flex:none}
+.i{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1140px,88%);margin:auto}
+.flex,.profiles a,.textlink,.resources a,.brand,.icon,.filters,.seg,.bar,.switches,.switches button,.byline,.pubhead,.foot{display:flex;align-items:center}
+.between,.foot,.bar,.byline,.pubhead{justify-content:space-between}
+[hidden],html:not([data-theme=dark]) .sun,[data-theme=dark] .moon{display:none!important}
+header{position:sticky;top:0;z-index:10;background:var(--glass);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar{height:76px;gap:26px}
+.brand{font-size:19px;font-weight:680;letter-spacing:-.65px;gap:11px;white-space:nowrap}
+.brand svg{width:35px;color:var(--accent)}
+nav{display:flex;align-items:center;margin-left:auto;gap:clamp(24px,3vw,42px);font-size:14px;font-weight:500;color:var(--body)}
+nav a:hover,.profiles a:hover,.resources a:hover,.foot a:hover,.textlink:hover,.bar button:hover,.titlelink:hover,nav a[aria-current]{color:var(--accent)}
+.switches{gap:12px;padding-left:22px;border-left:1px solid var(--line)}
+.switches button{justify-content:center;font-weight:550;font-size:14px;min-width:30px;height:30px}
+.switches svg{width:20px;height:20px}
+.skip{position:fixed;top:-100px;z-index:11;background:var(--bg);padding:.65em 1em}
+.skip:focus{top:10px;left:10px}
+.hero{display:grid;grid-template-columns:48% 52%;align-items:center;padding:clamp(66px,6.5vw,99px) 0 clamp(72px,7vw,105px)}
+.intro{position:relative;z-index:1}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--accent);font:600 12px/1.5 var(--mono);letter-spacing:1.55px;text-transform:uppercase}
+.kicker:before{content:"";height:2px;width:30px;background:currentColor}
+h1{font-size:clamp(60px,6.65vw,91px);line-height:1.09;letter-spacing:-.069em;font-weight:600;margin:18px 0 20px}
+.role{font-size:clamp(17px,1.46vw,20px);line-height:1.51;letter-spacing:-.025em;font-weight:510}
+.bio{font-size:clamp(16px,1.27vw,18px);line-height:1.66;color:var(--body);max-width:465px;margin:20px 26px 0 0;text-wrap:pretty}
+.profiles{display:flex;gap:14px 23px;margin-top:30px;flex-wrap:wrap}
+.profiles a,.resources a,.textlink{gap:7px;font-size:14px;font-weight:550;white-space:nowrap}
+.profiles svg{width:18px;height:18px}
+.figure{position:relative;margin:0 -4% 0 1%;align-self:center}
+.plot{position:relative;aspect-ratio:1.66;width:100%;background:radial-gradient(ellipse closest-side at 39% 48%,rgba(83,124,255,.06),transparent),radial-gradient(ellipse closest-side at 72% 59%,rgba(14,184,175,.06),transparent)}
+.portrait{position:absolute;left:51%;top:50%;width:39%;max-width:222px;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;background:#fff;border:7px solid #fff;box-shadow:0 0 0 1px #a1b5eb70,0 13px 44px #223e9626}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 13%}
+.applied{color:var(--body);max-width:480px;line-height:1.66;font-size:15px}
+.plot canvas{display:block;width:100%;height:100%;position:absolute;inset:0}
+
+
+
+
+.section{padding:70px 0 82px}
+.wash{background:var(--light);border-block:1px solid var(--line)}
+h2{font-size:clamp(32px,3vw,42px);font-weight:575;letter-spacing:-.052em;line-height:1.18}
+.textlink{color:var(--accent)}
+.textlink:hover,.resources a:hover{text-decoration:underline;text-underline-offset:4px}
+.byline{margin-bottom:33px;gap:12px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,2.5vw,36px)}
+.project{display:flex;flex-direction:column}
+.art{display:block;aspect-ratio:2.42;border-radius:14px;overflow:hidden;position:relative;margin-bottom:23px}
+.art canvas{width:100%;height:100%;display:block;position:absolute}
+.emotion{background:linear-gradient(120deg,#dae4ff,#e9eaff)}
+.duplex{background:linear-gradient(120deg,#cdf1ef,#dcf6f0)}
+.asr{background:linear-gradient(118deg,#e9defd,#eee7ff)}
+[data-theme=dark] .art{filter:brightness(.83) saturate(1.15)}
+.venue{font:550 12px/1.6 var(--mono);color:var(--muted);letter-spacing:.45px}
+.project h3{font-size:clamp(20px,1.74vw,24px);letter-spacing:-.038em;line-height:1.26;font-weight:600;margin:9px 0 11px}
+.project p{color:var(--body);font-size:16px;line-height:1.57;text-wrap:pretty;margin:0 0 20px}
+.resources{display:flex;gap:20px;margin-top:auto;flex-wrap:wrap}
+.resources a{color:var(--accent);gap:4px}
+.resources a .i{width:15px;height:15px}
+.pubhead{margin-bottom:26px;gap:15px}
+.filters{gap:16px;flex-wrap:wrap;margin-bottom:21px}
+.seg{gap:23px;flex-wrap:wrap}
+.seg button{position:relative;color:var(--muted);font-size:14px;font-weight:550;padding:9px 0}
+.seg button[aria-pressed=true],.seg button:hover{color:var(--accent)}
+.seg button[aria-pressed=true]:after{position:absolute;content:"";bottom:0;height:2px;left:0;right:0;background:currentColor}
+.searchbox{display:flex;align-items:center;margin-left:auto;gap:8px;min-width:150px;padding:0 12px;color:var(--muted)}
+.searchbox,select,.more{border:1px solid var(--line);border-radius:8px;font-size:14px;height:41px;background:var(--bg)}
+.searchbox:focus-within{border-color:var(--accent)}
+input{width:215px;min-width:0;color:var(--ink);padding:0;outline:none!important}
+input::placeholder{color:var(--muted)}
+select{padding:0 10px;max-width:130px}
+.pub{border-top:1px solid var(--line);padding:23px 0;display:grid;grid-template-columns:152px minmax(0,1fr) 28px;align-items:start;gap:20px}
+.pub .venue{letter-spacing:0;font-size:13px;line-height:1.45;padding-top:3px}
+.pub .venue b{display:block;color:var(--accent);font-weight:600}
+.pub .venue b.pre{color:var(--aqua)}
+.titlelink{font-size:18px;line-height:1.42;font-weight:580;letter-spacing:-.023em;display:block}
+.pub p{margin-top:6px;font-size:14px;color:var(--muted);line-height:1.6}
+.pub strong{font-weight:600;color:var(--ink)}
+.jump{color:var(--muted);margin-top:4px}
+.pub:has(.titlelink:hover) .jump{color:var(--accent)}
+.more{display:flex;align-items:center;margin:16px auto 0;gap:9px;padding:0 19px;color:var(--ink);font-weight:550}
+.more:hover{color:var(--accent);border-color:var(--accent)}
+.empty{padding:34px 0;color:var(--muted);border-top:1px solid var(--line)}
+.history{display:grid;grid-template-columns:1fr 1fr;gap:9%}
+.history h3{font-size:21px;letter-spacing:-.03em;font-weight:600;margin-bottom:19px}
+.history dl{margin:0}
+.history dt{font:500 12px/1.4 var(--mono);color:var(--accent);margin-bottom:6px}
+.history dd{margin:0;font-size:15px;color:var(--body)}
+.history dd b{display:block;color:var(--ink);font-size:17px;font-weight:560;letter-spacing:-.02em}
+.history dd+dt{margin-top:22px}
+.contact{padding:60px 0;gap:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.contact .mail{letter-spacing:-.035em;font-size:clamp(20px,2.3vw,30px);color:var(--accent)}
+.mail:hover{text-decoration:underline;text-underline-offset:5px}
+.foot{padding:21px 0 30px;gap:15px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.foot a{display:flex;align-items:center;gap:7px}
+@media(max-width:1100px){
+  .wrap{width:90%}.hero{grid-template-columns:50% 50%}.profiles{gap:13px 16px}.profiles a{font-size:13px;gap:5px}
+  .figure{margin-left:0}
+}
+@media(max-width:900px){
+  .hero{grid-template-columns:53% 47%}.profiles{gap:12px 15px}.profiles svg{width:16px;height:16px}
+  
+  .projects{gap:18px}.project p{font-size:15px}.resources{gap:14px}.pub{grid-template-columns:129px minmax(0,1fr) 24px}
+  .seg{gap:14px}.filters{gap:12px}.searchbox input{width:160px}
+  .bar{gap:18px}.switches{gap:6px;padding-left:14px}nav{gap:18px;font-size:13px}
+}
+@media(max-width:760px){
+  html{scroll-padding-top:104px}.wrap{width:89%;max-width:580px}
+  .bar{height:auto;display:grid;grid-template-columns:auto 1fr;gap:0;padding-top:10px}
+  nav{grid-area:2/1/3/3;justify-content:space-between;margin:0;font-size:13px;padding:12px 0 10px}
+  .brand{font-size:18px}.brand svg{width:31px}.switches{border:none;justify-self:end;gap:14px}
+  .hero{display:block;padding:45px 0 36px}.kicker{font-size:11px;letter-spacing:1.3px}
+  h1{font-size:clamp(52px,13.6vw,76px);margin:16px 0}
+  .role{font-size:clamp(16px,3.7vw,19px)}.bio{font-size:16px;margin:16px 0 0;max-width:100%}
+  .profiles{margin-top:22px;gap:14px 18px}.profiles a{font-size:14px}
+  .figure{margin:26px -3% 0}.portrait{width:37%;border-width:5px}.plot{aspect-ratio:1.94}
+  
+  .section{padding:43px 0 50px}
+  .projects,.history{grid-template-columns:1fr;gap:38px}
+  .project h3{font-size:23px}.project p{font-size:16px;margin-bottom:16px}.art{margin-bottom:16px;aspect-ratio:2.68}
+  .byline,.pubhead{margin-bottom:23px;flex-wrap:wrap}.byline .textlink,.pubhead .textlink{font-size:13px}
+  .pub{grid-template-columns:1fr 20px;gap:7px 8px;padding:19px 0}.pub .venue{grid-column:1/-1;display:flex;gap:9px;font-size:12px;padding:0}.titlelink{font-size:17px}
+  .filters{gap:12px}.seg{width:100%;gap:22px}.searchbox{flex:1;min-width:0}.searchbox input{width:100%}.history h3{margin-bottom:16px}
+  .contact{padding:43px 0;gap:12px}.foot{font-size:12px}
+}
+@media(max-width:440px){
+  .profiles{gap:12px 15px}.profiles a{font-size:13px}.profiles svg{width:16px}
+  .seg{justify-content:space-between;gap:5px}.seg button{font-size:13px}
+  .kicker{font-size:10px}
+  .byline h2,.pubhead h2{font-size:28px}.history dd b{font-size:16px}
+  nav{font-size:12px;gap:6px}.byline .textlink,.pubhead .textlink{font-size:12px}.role{font-size:15.5px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{header,.filters,.more,.skip,.jump,.foot a{display:none!important}.wrap{width:100%}.pub,.project,dd{break-inside:avoid}.section,.hero{padding:22px 0}}
+@media print {
+  @page{margin:15mm 16mm}
+  :root,[data-theme=dark]{--bg:white;--ink:#101828;--body:#253752;--muted:#46556c;--accent:#1944a6;--line:#dde2eb;--light:white;color-scheme:light}
+  main{display:flex;flex-direction:column}.hero{order:0;padding:0 0 15px;grid-template-columns:78% 22%}
+  .figure{display:block;margin:0}.plot{aspect-ratio:1}.portrait{width:95%;box-shadow:none}
+  .plot canvas,.profiles,.foot,.textlink,#research,.kicker,.contact h2{display:none!important}
+  h1{font-size:29pt;margin:0 0 6px}.role{font-size:11pt}.bio{font-size:9pt;line-height:1.45;margin-top:9px;max-width:none}
+  #contact{order:1;padding:0 0 15px}#contact .mail{font-size:10pt;letter-spacing:0}#contact .mail:after{content:'   ·   pengyizhou.github.io'}#contact svg{display:none}
+  #background{order:2;padding:14px 0 18px}.history{grid-template-columns:1fr 1fr;gap:6%}.history dd,.applied{font-size:9pt;line-height:1.4}.history dd b{font-size:10pt}.history dt{font-size:8pt;margin:0 0 3px}.history dd+dt{margin-top:10px}.history h3{font-size:12pt;margin:0 0 8px}.history .applied{margin:0}.history dl+h3{margin-top:18px!important}
+  #publications{order:3;break-before:page;padding:0}h2{font-size:18pt}.pubhead,.byline{margin-bottom:14px}
+  .pub{padding:9px 0;grid-template-columns:25mm 1fr;gap:5mm}.pub .venue{display:block;grid-column:auto;font-size:8pt}.titlelink{font-size:10pt}.pub p{font-size:8.5pt;margin-top:4px;line-height:1.38}
+}
+</style>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+ <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+ <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.75"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></symbol>
+ <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10.1 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+ <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5ZM5 11v6q7 5 14 0v-6M22 10v7"/></symbol>
+ <symbol id="in" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2" stroke="none" fill="currentColor"/><g fill="var(--bg)" stroke="none"><circle cx="7" cy="7" r="1.5"/><path d="M5.7 10h2.7v8.5H5.7zm4.5 0h2.6v1.15c1.6-2.3 5.7-2 5.7 2.3v5.05h-2.7v-4.7c0-2.35-2.9-2.35-2.9 0v4.7h-2.7z"/></g></symbol>
+ <symbol id="orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><path stroke="var(--bg)" d="M7 10v7m4-10v10h2a5 5 0 0 0 0-10Z"/><circle cx="7" cy="6.9" r="1.15" fill="var(--bg)" stroke="none"/></symbol>
+ <symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .9A11.2 11.2 0 0 0 8.45 22.7c.56.1.76-.24.76-.54v-2.1c-3.12.67-3.78-1.33-3.78-1.33-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.23 3.27.94.1-.72.4-1.22.72-1.5-2.49-.28-5.11-1.24-5.11-5.54 0-1.22.44-2.23 1.16-3.02-.12-.28-.5-1.41.11-2.97 0 0 .95-.3 3.09 1.15a10.8 10.8 0 0 1 5.6 0C17 5.17 17.93 5.47 17.93 5.47c.62 1.56.24 2.69.12 2.97.72.79 1.15 1.8 1.15 3.02 0 4.31-2.62 5.25-5.12 5.53.4.34.76 1.03.76 2.08v3.09c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .9Z"/></symbol>
+</svg>
+<a href="#main" class="skip">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg viewBox="0 0 39 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"><path d="M3 15v6m5.5-12v18M14 3v30m5.5-20v10M25 7v22m5.5-18v14M36 16v4"/></svg>Yizhou Peng</a>
+    <nav aria-label="Main">
+      <a href="#research">Research</a><a href="#publications">Publications</a><a href="#background">Background</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="switches">
+    <button id="theme" aria-label="Dark mode" aria-pressed="false"><svg class="i moon" aria-hidden="true"><use href="#moon"/></svg><svg class="i sun" aria-hidden="true"><use href="#sun"/></svg></button></div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap hero">
+    <div class="intro">
+      <div class="kicker">Speech &amp; language research</div>
+      <h1>Yizhou Peng</h1>
+      <p class="role">PhD student &amp; Research Engineer II<br>Nanyang Technological University, Singapore</p>
+      <p class="bio">I work on expressive speech, full-duplex dialogue, and multilingual speech recognition. I’m especially interested in how a laugh, a pause, or a change of tone shapes what we hear.</p>
+      <div class="profiles">
+        <a href="https://scholar.google.com/citations?user=UwxLEmwAAAAJ" target="_blank" rel="me noopener"><svg class="i " aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a><a href="https://github.com/pengyizhou" target="_blank" rel="me noopener"><svg class="i " aria-hidden="true"><use href="#git"/></svg>GitHub</a><a href="https://www.linkedin.com/in/yizhou-peng-18425b202/" target="_blank" rel="me noopener"><svg class="i " aria-hidden="true"><use href="#in"/></svg>LinkedIn</a><a href="https://orcid.org/0000-0002-5718-570X" target="_blank" rel="me noopener"><svg class="i " aria-hidden="true"><use href="#orcid"/></svg>ORCID</a>
+      </div>
+    </div>
+    <div class="figure">
+      <div class="plot">
+        <canvas id="wave" aria-hidden="true"></canvas>
+        <div class="portrait"><img alt="Yizhou Peng" width="205" height="273" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAA3ADcAAD/4QCMRXhpZgAATU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAADcAAAAAQAAANwAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAAM2gAwAEAAAAAQAAAREAAAAA/+0AOFBob3Rvc2hvcCAzLjAAOEJJTQQEAAAAAAAAOEJJTQQlAAAAAAAQ1B2M2Y8AsgTpgAmY7PhCfv/AABEIAREAzQMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2wBDAAEBAQEBAQIBAQICAgICAgMCAgICAwQDAwMDAwQFBAQEBAQEBQUFBQUFBQUGBgYGBgYHBwcHBwgICAgICAgICAj/2wBDAQEBAQICAgMCAgMIBQUFCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAj/3QAEAA3/2gAMAwEAAhEDEQA/AP7+KKKKACiiigAooooAKKKKACiiigAoprukaGSQhVUEsxOAAOpJr88P2jP+Csv/AATo/ZUhhPxo+LXhOznuRKYLHS7k6vdt5PDAwactw6YPHzhRnjNVGDlolcD9EaK/nDvv+DqP/gkxbaTDq1prXjK4El49pLB/YMsMkIRivmN50iKVOMgIWbHVQeK7OH/g56/4I/y+J08OP481aNJEgePUn0O8+xsJj83zKhkHlf8ALTMYx2yeK3+p1f5GB/QTRXw9+zR/wUn/AGFv2wL3+yP2dvib4Y8R6htDjS4rg21+ysu4MlrcrFM4285VTjvivuGsJQcXaSsAUUUVIBRRRQAUUUUAFFFFABRRRQB//9D+/iiiigAooooAKKKKACiis3WdY0rw9pF1r+u3ENnY2NvJd3l3cOI4oYYVLySOx4VVUEkngAUAaVfz0f8ABWT/AIOH/wBlP/gnNpU3gH4c3GmfEf4nM0kH/CN6XeK1lpDR8GTVriHeYyG4Fun71sHOwfNX8/H/AAXh/wCDmDVfGeoXH7Mv/BOjxTJaeGWgudO8TeONPi2XOqTN8jw2Esi74rZB/wAtk2vISQDswT/Ezp2meIvH+py3dy01wZpN880zM0kzMcySs5Jzz6nmvWw+AXxVSowcnaOrP2X/AOCgH/BwR/wUR/b809vCnibxa/hbwmrmS48L+DFbS7SZx9wTTxsbmdcfwSzMucnA4x+H76vq19PKyuyrJgyorH5+d3zEcnnt/wDrr3HxL8LLjT/C9xLbwyGW2eOWUxLhQki/KeccHPXtg1t+A/ABmtXvyiW8gJ3vImRbQKuSwJ4Lnrk9OMAk8ei8fSpwagrHZSyqpKfKzxH7NfqYri9dvtTNvMTLkoGxlmAHU9QepNaDeHdZW3aaa5KK0ZUBj8wGM4x/DkdcfjXuNp4BU+ZfwJtiEg2zTZMjk8bnJGeeoGOB0rp7fwRdXrNa30RId/L+cbTgkAt044IxXHPMX3OyOVdGj588K678T/hnqNv4x8J6peWd1bgPaXFpM6SR7eQVPBHTjpX9N3/BL7/g6M/a1/Zj8QeHfhX+07cP49+H0LiyuTfJv1y0hbhWgu2IaQR8HZIXyuQOcGvwZ1LTdAa1n0y7zkyeUGK4AGeo/DpXh3iPwJqmjAy2ymVZAZEjYc8HCup9+QQeh/Ot4YuFVWqo5a+XOHwH+x5+wr/wVU/Yx/4KKf2ta/s1eIprzUNFYtfaRqlq9leC3LKqXCI+VeJ9wwQxYZwyqa/Rev8AER+E/in40/CNV+IvwY1vVdCuI2S6e4s7qSGSJlYspjdCMkE5UHOSAeuK/wBHn/ghj/wXn+Bv7Z3gPwd+yd8XNU1q1+MNjpAsJrnXo98WvSWavmWO7VjvuDEitIJFjLsTsBrz8Vgkrum7o450pRSbW5/TrRRRXmmYUUUUAFFFFABRRRQB/9H+/iiiigAooooAKKKKACv4hP8Ag7o/4KZ+I/hr4d8Pf8E+Pg7qUtte6/bL4j8fyWUrpJ/Z2SLKwfao+WdlaVwG5VVBGDX9r3ijxHpPg/wzqPi7XpVgsdLsZ9RvZnICxwW0bSyMSeAFVSTX+Px+0P4v+KH/AAUa/bR8Z/tD+MZ3ubrxP4juJLRnyUtdPjbyrSCIEnakNuqKoBxx712YNxi3VntE6cJhZVpqEN2fnH4F+CPi/wCJerottA7KijzG/hV2PqP4iSeB0/Ov0a0z9nWHwNpMem2sASY2gaWeXsMMVJGQBkDIHf24z+m/wc/Zv0HwbpEOmafbqPKRQ8m3ksByc475NdP8W/hAs8UMFhCTLM4lkwp+cxrsjjz6EkZ9q+LzDi51a6jF2R+55RwFChh3Kes2fklqngi3bSHXyxPNeJ9mRT96VVBwTxkLlic+nrkVR8J/B61ZRY3s/wBoYMCxlfbGzk5I8tcEnOM+wwfSv0W0X9lL4leJ7jytLsprgsPLadIyW2AANtHCqpPQbunrX1t8P/8Agnrr2nMNR161eN2GWZjuZs9sJyenY16izuioW5jxP9WMS6l+Q/HK0+ENxY3AivY4Jbt1zaW0THEe7JMrjkkhRknHt7U3xH8OLz+0Hk0e1lMcbKJppVb53Vd7EAZ46fiPY1+0d9+xj8QpZ57zTdIeC2dWhUyqfOdN391QxG7GcE/Ujv1Xg39h/wAe+MrqM3unS2lsjgi1z8uVGMsSMueASRx2ycZrnjm1Fv4i6+QYiMVeGh+CMHwS1XWSur6pZL5aElCqn97nqu0YzxkDHQ4rJl/Zr+J/xG8W2/8Awiuk3T20alTM6lY4/mPB5yAMBj7nHUmv6wtG/YUgsLYJq8EGV4ZQSVI9MHGM98H611Mfwc0vwfHJHYQopIwQqjAGOgA4x6+tcGN4qhS0g7s7sp4KqV3eqrI/mosf2O9Tl0RtDGnyWMVsGhiadm/eb2LbinJ4Bx3PavzT+Mvws8f/ALPPxCsfFOgXN7p17Y3i3dhqFqxheKeJgyGOSPBDBvmByMV/Yp4y8GiaVpookDYPQCvz3/aj/Z00z4qeB7mzWFFvYAZ7clQcyKOAfr0rDJuNJe2TqPR/gexxB4eU54Z+xXvLbzP6d/8Ag3l/4LW/8PKfhPcfBP45S2tt8WfBWnwtfSBlT+3tOXEQvkQnJnQgfaAo25ZX4DYH9KVf4zX7Hfx78f8A/BPb9sjwf+0t4OlmspfCviJF1e3VTi50yRvJvreROAyyQFwATwcEcgV/sc+AvG3hz4l+B9G+Ivg64W70nXtLtdZ0y6XIE1reRLNC4BwRuRgcEZr73FQjdThsz+fcTh5UpOMkdZRRRXIc4UUUUAFFFFAH/9L+/iiiigAooooAKKKKAPzU/wCCxHxDX4Y/8EyfjN4jEpimn8F3ei2pVtjGfVitjGqn1Jmr/Pb/AGOvhtHpcqSTxIDHGAGIBO5uvIr+2r/g421ZrT/gnHNoSyOn9seOdAsH2/xKkklwQfbMINfyIfs92baPcpYMCAQCPUniuDOqzhhJeZ99wBhVPFKT6H3z4T8KR5VQvU46V9F6F8M9DvPKl1GBZNpBBIyR+lcr4CsFeONz1GM19N6Da7tgI9M1+H1ZPncrn9OYWheCueoeAvC3h/TLcG1giU4ByF/TpXrUWnafKA0kYwOM4Fcz4ZtUjTy15Hpmu/EbBVVlGB3rSM5W1Zbw0XIorpult8rxx7ep4rorXTrWFGaHarcHI4NZDRRq3QEdQTWiofC7doz3zislOd9TaeEg47GFr8gaMxqEwOM55rwTxLpUUhdu5Gcdq+gNVtEALFhnJJryPXLQOG5GfUUq1+htRpJaHyz4o8PRCNpGA4zjtXyZ430jyTJwMYPavvTxFaI8LEnqOn86+RviTBHHZyMOwPPTiuahNqaNaqXK7n8537Ynwjsm17UdVtYowkzFmCZG4lcHOOe+Qfwr/RK/4IHfFeb4uf8ABJz4Q6ne3DXN1omiz+E7qR/vZ0W5ltIwTk5xCkfPf0Ffws/tC6Y2qyTbFUyM5TLZwAc9x05A5/Gv69f+DX/Ux/w7v1bwiEKDRPiXrVupJPzLcQ2txnngcyHgV+9ZFXlPBpS6H8q+IOEhDFSnBWuz+jiiiivQPzsKKKKACiiigD//0/7+KKKKACiiigAooooA/Bn/AIOK7Zrn9gWyXYzqnxB0eRgpwQRDdbT/AN9EV/KP8G9NebUbZgDu3Atn24r+z3/gtj4Lj8Y/8E8vFzvuzpN5perqVTeB5V2kTFhkfKFlYk54r+RD4MaUkN011wdhVFwOFGK8TiNv6qfp/hvG9ax94+DQtvGu844GfSvobw7cB5lA7Y6V8U3nxC07w7b+dcyBSoJ255JFdB8Nv2o/ArasNP1yUwHkb8Ep19eMfU1+XUsrrVFdRP6LlmNGklGTP050SWNYFzle9dS18jKUBPHT69K89+HniLwb4zskudF1K2mU9kcEDIz1BFetxeH7eTKowbGDwc0quW1YLVHTh69Ka5oyMfeXAYE04MzSAbj7jFdIukLBtIHHXOc06Wytkw5wD3JrL6o9Gd0ZRtY5O/cjkHPr9K8v1qZYyzNz61759i0mYEvIgUdSx6Gvlb41fEX4d+ArZ7m/1C3XG7I8xRgr1B962eWTkvdVzneLo0377scL4kurcQsxNfI/xNlW4tJhF17Afyrldd/ae0DX9QaHQCs0AYK7FsBgTjKnoaINctPE9qbq1ferjOT1B7g1z1MsqUbSkjneNp1U+Rn53fFDTV8qeZ1+cKzA47jscdeP5V/Ud/wbSXsqfs2fELQAT5Nt43hu4xjADXNhEHx/36Ga/nH+NGkwaVeJcrwsm5j6AqM1/UD/AMG6HhR9J/Y78TeKnRk/tnx9d+XkYzHaWltEMe24tX6vw1Vvhmfzt4j0eSbT7n9AdFFFe6fk4UUUUAFFFFAH/9T+/iiiigAooooAKKKKAPyK/bm/bj/Y61nwr49/Y/8AHeuX0eoahoN7o1/f2enz3dhY3kkJMaTSxBjujk2lgqsFPBIIIr+Uf4GRveeF01IYzKCy46HoAf8A9dUNWk+KR/a88dL4nv5VH/CW6nBcWLrui3faZGZyGyd2eCQRxXtXwn0S0SMaTaxCNI5ZMIvAGXJAFfG5nmEqtKcZLRPT8dz+p6Ph5SyeWGqUJuTnG8tdL2T00038+hytv8Jr/wAc+JS00jLErBNzdF7kgdzX1l4V/Yn+CniXTY7HxLDeXGFGfLuXt8t/ePlkZOefmJqe5sx4ah+0IjN3AQHr7Yrk/hlZ/Fv4seNLu3vtRm0jSYYpTawWQQ3VxLGMqiiTMceTxllYn2rw8Pia9WpGjQ6nsV40oUZ160dI7lXW/wDgn3rvgPUP7W+BvjXxBYQhzINNupfPjAxyA3BxxX0D8KtZ+N/gi5t7LxvdR6rCg8qWSNSrrj+Lnr64r8nv2Qf2jP2rfif+01pvwVj1fxE91e6lbW2q6de6ALeDSYES5bUmmuS6sRZPHAisyKJ97YC4Gf2s8P6pqt/4u1TwF4qhgTXNFdPtv2Y7oZ4ZSRFcRdwG2kMpwVbjoRXdndDGYSKeItJPqjxMgx2ExUpfVU4uOrTTWl9+1j6MtPEkd3aJIWBDJnisrxHriwaW/wBn5cqdgz1IHSn6H4UN5C0aOEwM4zVvXPBkdpFG0rsxxkLnj8q+alU+1Y+5VVzjy3Pz1+I3hH9pjx7cPY+G/E1ro9rJ8rbbfzJETuVOQST654rzHRf+CaXh3xCDqvxy8aeJfEErfN9mW6+xwDvghBuP5ivtDXNQ1648e6X8NfDMkFvqGr+ZL9qufu2tpEQskoXq7knai+uTxivwk1H4k/tcH9sKb4O6/P8AEC61Rtft9PTQILKC20loP7SdJ5HvEf7QLY6ZtmW4HHm5UjaMn6fJMNjMXFujJRS/r1PiM/zDCYOcVXi5uX5d+iP0Y8Q/sY/CPRLJtI8KveWwXGwSTmQAr0KnGQfzB7g9a8c0X4Q6v8O9UmsYpGns5fnQ7slH7j/dbrXsfj/wn4v+GPxZa18G6xe6noEkuw2WoN5t1G+MnbIqqroPRhu5GDXs1tpJ1qxE8kbAbTkMuCD714uMrVqU50qzvbqfVYdQnRp1qcbKSPy+/aOtJ7Tw+LtE3kPtw2O5x39elf0YfsD/ALen7Hv7I3wA8C/s6zv4g/49459c8UGw2aaurak3nXG7c4nMUTt5fmCLG1QeRk1+JXxz8OQXflaZ5Ky/6bany2HDBJkYr9CBg+1fKP7VOm6vF8XfD4t7mSRotTMUaw5EJEkbqyImcYY8epr2MvzSpRowjTtq2cmF8OMLnmMqxxspJJK1nbXXXb7v1P8AR9hmiuYUuLdleORQ6OpyrKwyCCOoIqSuI+GenXGj/Dfw/pN3u8210Sxt5d/3t8cCK2ffIrt6+/T0P4/rQUZyinezCiiimZBRRRQB/9X+/iiiigAooooAKKKKAP46P+CiXwHk+E37c/jDWooSLHxDbReJrDZxl71v3wH+7Osg+lfMnwlt2t9RCn7ykZwcjPfmv2w/4LjeEns4vAPxJskIaaW+8O3ci8ZVtlxArH0ysnv1xX4jfDm7e31NhOux9/zL2B7gV8Fm9HkqVkutn95/W/DeePG5Tl86jvKKcf8AwGyX4I+9vD+nWmpIFnRWwP4hnrXX6Z8OksL/APtLTAYnc7v3Z25PrXFeDLpZSjA4Gea+qPC6pcxjkMvGc18vRVSDumfZRwN6eiOAg0/x9bX017o8yW9xcoEuLiCJIpplAwBJKiq7YHq1df4W+Gtp4bebxPqkEDanPC8UtwqAPschyrtyzZYA/MTXttja29ugcJk9jjp71ynjnWrfSdEmupm2xxo0jMx65HQ1ri6tWrrVm36nl0sLSo6U6aj3skrnj0fiKXTtZ+ydXYHPPY1p3mvzXGqpaSMfujHPavEvDmoXPiPWH1lsqjNkAj+HsBW34qv7nRLmLUhk+Wec8ZFcboPkue3h6el7Hs/i74U2ni60j8QaaI4r+OIeTNj5wM5K7uo5yRg15tD4f8c2dwz3t7ceb5fkly3z7D/DvOWx7Zr6D+GviW01zQkvbdwwI+ZAclT3711epWdvdxF2Rdw9MZyK68PzwXNSk0eTUownJxqQTXmr2PjCL4Y20N7/AGjcJulBJVmOTzyeTUOuwppcDRBAAV+b8a+htYjgs0d5FzjofSvmD4gakwimIJPBxXPVpzlrNnrwwkfikfC3xftEv9Wjt0xiaURegy5xXe/s3fBbS/i5+2H8KvCfiO0S5tofFD3d9A67leLTYvtRDZ6qduD6ivKfH97JNr9ukJHmeeu0N03bgBn8a/SH/gkb4XvfG/7X7eKZkb7N4W8NXt583O25vmS2znsWVm2j0U17GX0+ath4+f8Al/kcWNzlYPAZjWjKzjB29bSS/Fo/qUFFFFfqJ/DYUUUUAFFFFAH/1v7+KKKKACiiigAooooA/Jv/AILMeEL/AMSfshJq9hGznRfFWm6hMUXJSF/Mt2YnsA0q5Nfy/wDhq9ex1ZlmznzADnrzzmv7vPGvgzw18RPCeoeB/GNpFfaXqtrJZX1pMMrJFIMEeoPcEcg4I5FfyRf8FCv2TdF/ZI+NOmaN4NvL670bXdK/tCyfUCrTRSQSmKSEuiqHCjYQSAeea+fznBtp1V2P2vw44lorDxy2orTU3JPumtV96uQeCtV/1bktggHA6V9jeDNR2AFzw2AR7+or89Ph9qTywxDPIODz1r7N8G3TsirnnoM+lfDe3Sdj99pV7xR9ZWGoFoCqNnK5247V8iftAeK55JY/DkLEI7Ay+h9q+ltGlUW5Zj0HWvHPif4K0fxRE4mZ45QcpKh5Bx/nrXPWlzWURupBSvLY8P8AhH8Y/hla6xd+E473Tr6/s1Rb+1S4jae0duV82NW3Ju7bhzU3xl+P/wALYp7TQNR1DTNPuLqQW1p9ouI4TcSHkJGHb529AATXK+CP2WfAmk6/feIRZW5vtQA+13scax3EhHILOoBOD2966rxr+zR8NNf0xIb/AEyC4e3k86G4ljV5Y3XoyM2cECtrT5OUxeY0adVyUrq5P8KfFd/pOtGDSj5ls5XzQvK89xzxX21FqrGHccjcM4+tfMPwu8G6R4V09ra0DSFgC0kxDOTiveFljjsSFbAUYGT0z0/KuKlUlB2Z11a1OcnKGxxfjXWmAKswx0xXyr44v2eF8+hyBXs/iu7kZ5GY9CQPwr5k8daqIrSQgjoetKeJTZXP7p8dav8AatT8cQ20HLfaNw56BAWyfpjNf0mf8EZvg/ceEfg54j+K+qQss3irW/JsZpBzJYacvlq6kj7jzPLj1xX5tf8ABLP9nTwb+0H+0J4g1b4k6VBq+g+H9F8x7e6LeUb68mCwZClc4RJTgnHqOa/qo0jR9K8P6Xb6JoVtBZ2dpEsFraWqLFDFGgwqIigBVA4AAxX33D2X+7Gu+2h+CeI/GKjQrZRTjrJpyfktUvvszRooor6s/CgooooAKKKKAP/X/v4ooooAKKKKACiiigAr8eP+Cz3whl8Zfs66b8U9NiL3Xg7WFluGVcsLC/AglJPosnlMfQZNfsPX8lX/AAdG/wDBVjxb+x/8MfDX7KXwSvIIfEvjVDrXimUqsjweH7aUKltyTsN9KrKxxnyo2AI3ZrWjg5Yh+yj1O7LMc8NiKddfZdz49+GesLtTcehwwNfd/gi+ikiUk9O/tX4zfszfG/w58WvA2kfEbwtMDZatarMqt9+KT7skT+jRuGVvcV+nPw98Tq6KrMTwPyr8ezXCyp1JQelj+ucBj41KMakHdNXPstdfl0+w/d/Nxkgnr6V5pqfxJ0W08+61a4SFIz87SNjBHsf5VMZk1G3WFnYbl4AxkGvkf4o/s1WeqXsmtWVzfXAkkMssLXMvBPcAMAMe1c2Dqp+63Y9LB4SFaso16nLF9T6Msv2jfAtnKwLOVlGEmyOPUhT/AI5o1r9pDwTb232G1aS8J+/cFlhUH0VeScepxXxn4d/Zb8Bec+p6k+p2lw3+tK3cwUjp0DYIx7V1Wq/sx/BO5the34uL+W3IeCOaeWT5vX5mwPyr2KuHjyWX5n6KuHcs5U+e/nb/AIP6n0ho3xs8IakC1pcIpB+ZGcK659Qf6V7TpPiWK+04NA+4PkLyDkHpzXwd4A/Zr8KTakNU1KwiitFbEcRLMSoORncTX1ta2Gk+GbRbPSgUt4hhEJ+4APWvncVVitE7nwuY4KjSrtUJ3X9eZl+L7hgHkz1zyc18XfFHxCLa0lLMBjOee/SvfPHnjBI4nDOB1289vWvy5/al+Mum/D7wXrPjXV3/ANE0jT5tQlXOPM8tSyoPdzhR7mlgcO6tSMI9TmxGMjTpynN2SV38j+sr/gjN8JV8F/swT/E68QC88a6tLfK+4HNlZFra3HHTLiVsejCv13r/ADMP+DcH/gsr8Q/gN+1onwR+P3iC5n+HXxS1h4ZYtQmL22h69fPm1u4C5xDFK5WCdVwu1lcjKV/pn1+7Ty14WEKb2sfxvnWPeKxdXEP7Tb/y/AKKKKxPMCiiigAooooA/9D+/iiiigAooooAKKKrXt7Z6bZy6hqM0VvbwRtLNPMwSONFGWZmbAAA5JJwKAPJ/wBoD46/Dj9mX4L+JPj18W75NP8AD3hfSptV1K4b7xSIfLHGP4pJXxHGv8TsB3r/AB3v+Ckv7Ynjv9vj9qnxb+0j46Z45tdvj/Z9huLJp+mwjy7S0Q/3YoQoJ/ibLdSa/Z7/AIL7/wDBa/xd+3V8U9Z/Zx+D9+9n8I/C2tNZ2cVsQP8AhIL6yco+o3Dry0IfIto87Qv7wgs3H8yM7faLjDHjOeO5+nSv0PJsp+r0XUqL3pfguxxyrc0rLY/Uv/gkZ8VdX07/AIS34YXEztBYTW+u2VuTnak5MVxt7/eEZx6k1/Sp8OfiFHJHFNFKCvHHf6V/Jl/wTl8T6R4C/ax0uHWDstPEljP4eeRiAqzTlZYMk+skYUe5r+kO/wBE1jwTfm6s93kMd2Byvsa/EeOsG44ya76o/ovw5xznl8Yt35W1+p+sPhXxP9ugjeElmA6D1Feq2m7Wduw4OMMK/Ln4cfG2DTL2O01RzHuIGT0P61+gngv4i6TLGl7BKhDKM4IyT6V+cfV5xd0fozxSTszudW+GGpawgEBUMCARt6j0zVTT/gvrdiRLOqs45OemO2Bg16rpfxMsbi1MkDRjgfXIyCD6U2b4l21u2+eXaCeckYU+nFdToScdZExx8Iuxy0miXWmWwEv8OcivJ/Fmtx2UT72AK5J59a1PH3xd0q3WR5JkXqfvCvgX4jfHK31a5fT9FkEqj/WTqflB9Ae9edUoSZ0PHxash3xK8eW0LSx7wTk/Tua/Cj/gqR42u7P9mi/eR2V/EGs2WjWy5/5Zq5uJTj3EQX8a/UMWup+PdYGnWO5oyQ1xKOw9M+9fkt/wWdFpZW3gH4XWZUPHPeazPEvUKiLDESPcs+Poa+t4Twn+10aXVs+T4zxjWW15J9LffofiV4Fkm0vybq3Z42jZXSRcqysvRgRyCD3r/Wb/AOCCP/BSOz/4KC/sW6bbeL71ZviD4BhtvDni9HYebdqiYs9Rx1IuYk/eH/nqr+or/Jy8gadbRq+VOcdO3pX6y/8ABHr/AIKReI/+CcH7XmifGCOS5uPC9866L430mAn/AEzR7hx5jKmQGmt2xNDn+JdvRjX9KYvLliMM4L4lqv8AI/lqVSzVz/XsoryX4H/Hf4QftJfDXTvi/wDAzxBpvibw5qse+z1TS5RLGSPvRuB80ciHh43AdTwQK9ar85nBxbjJWaNgoooqQCiiigD/0f7+KKK8w+L3xr+EPwB8FXPxH+NvibRPCmhWalrjVdevIrO3XAztDSsu5jjhFyx7A04xbdkB6fWVrmu6J4Z0i41/xJeWun2FpE091e30qQW8Ma8s8kkhVUUdySBX8iv7dP8Awdufs2fCiG98L/sWeHLn4gajEXhXxTrok03QVdcjdBFxd3YB/wBmBT2Y1/FJ+3X/AMFiv27f+CgOqzR/HfxtqE2ieaXtfC2kf6DosJH3dtpCQrsB/HKXb/ar6LB8NV5pSq+4vx+7/M554mK0Wp/oNft3f8HPP/BPH9ki3vvDXwq1CT4seK7cmJLHwvKqaRHLg/6/VHBiKqQM/Z1mPbiv4PP+CiH/AAXi/bs/4KN+KW8P+PPEk3hrwPNc4h8B+FpJLLS/KBDBbog+beNkA5nZhn7qqOK/FG7uL24kLXDM+eMk/wBaoWIkg1a2dxkCZQfp0619JhsroYezgrvuzGUpPdnt8TyyuZH5+bdg9896tQ2avIxAwOPrx1q99kxCs6cblGPXNaGn22ZBgZOfTv8A4169SbasZ04Is2KXVu8eoac8kNzayJcW8yHa0ckbBlZT2IYZFf17/safGTR/2sv2f7HxPdLH/bVjGuneILUY3JdxKAZAP7so+cemcV/JrZ2ixybHXOc5/wDrV91/sB/tLX37LvxugGoyEaDrskdpqUbn5FYnCSEngAZwTXwPG+RPFYf2tNe9H8V1P0bgPPfqmK9nUdoz0+fR/wBfofv/AON/hVJpzM6RnZztIHIryC38X/ETwKzW+lztLF0EcnzYA4x6/wA6/WvTdJ8M/ETw9HrWklHiuIw+OMYI6cdP5V4n4r+AVvdXbGNCuSeo+UZ9K/CFbqj+gJQU1Y+Grb9p/wCKdnmMLEDxkNuHT14FV7/9pr4t6gHiimhiJ6MFJwemee9fTN/+y1qbpmDy2OTt3dPxrKH7K/iaf5ZDDCoP8I6iplUgjKGETeqPjW98WeONfYN4i1O6nUnHlL8oPtkc16F4I8HeJPF9wmn6dC8cO75nK8Cvr3w3+ytY20yS3ztOQcsqrnn+VfVng74baT4fgVLW22kD7igFjjuT2rGVW6vFHTDCtM+fdH8D6B8L/CUuram8UFvaW73N5dzYVVSNd0jux4woBLH0Ffx1/tXfGW+/aP8A2gNc+JrvI1g05stEicY8rTrclYfl7F+ZG/2mNfuR/wAFg/2vrXSdKb9l74eXaG81CNZPE09s/EVsTlbUMO8hGX9V471/OvLZ+RCAOTgD/PFfqvhtw7JJ46qtXpH06v5n5F4l8Qxm44Ck9FrL16I8v1iMb9mMben0qlpcDw8kE85AJ7de9dfe6YJZCZOAPT3qBbIxvhQMFeD2Hc5+lfs9JNI/Gakbyufsd/wSI/4LVfEn/gk5401y7m0m48YeBPESwjW/Cj3htWjuY3AS9s2KvGk4QlG3LtdCAeVUj+8v9hb/AIOFf+Can7dH2Xw9oXjBPA/iu4CKfCvj0x6XO8rnAS3umc2twSeAEl3n+4K/yW/iHdfY9HRI+DNKBweflOTn8q8ig1a6s2BR2yGyD/WvLzHK6GIlzS0l3JjKUdD/AHwY5I5Y1liYMrAMrKcgg8gg9wafX+O5+wp/wXs/4KM/sKmz0T4b+Or3WfDNqQp8I+Ly2r6WIgclIlmbzrbPTMEiY9K/tH/YP/4O4v2LvjwLHwd+1/plz8J/EM2I31hC+peGpXOBnz0X7RbAk9JYmVe8lfKYvh6vT96HvLy3+43hXT30P63KK8++GXxZ+F/xp8J2/jz4Q+ItF8T6LdqHt9V0G9hvrVwRniWBnXPqM5HevQa8Jpp2Zsf/0vqn/goj/wAHcPw08DLffDv/AIJ9aCPEmoqGhPjvxTE8GmxNkjfZ6f8ALNceqtMYl9UYV/Ev+1H+3D+09+2l44l+Iv7TnjTWvFd0GZoE1CbFrbDnEdraRhYIV7YjRffJr4tE1zezkdQrFQ3Pr696stJNKfLQEBcdBwAe9fq+CwOHw0b0oa93ueNUqTm7XItR1W41qcNJ8qIuI0C9B1qsLIlCMY6HIOc8itqy0/cGZgFz04zxx/Ktm3sRONyg47gfT1rScnJ3ZutDiZNP2/N7Anrk4H9O9YtzYmO3M8OPlYHd33A5r1yTRs7VVTwOuf8APUVmalpJa1YqByOwJzjoayqR0C7T1PVtEtV1Lw5Be4zuVZCwB/iH4d+MVq6dZAShunynrWb8G5hfaVJpdycPAxTHcqTkfT0zXo50d4JygT5FJ5H9K7KdO6Ui1MrpbsVWQKCcYA6GrTWBv7XYV5HGB/Wr0NqzRhsD5s4bHp9K0rRfJcuO4+v4/jTqU00dFOVrH9AP/BJT9tGTWLFf2f8A4jXm7UtNQ/2XNK3z3FovGAT954hgMOpXB5wcf0MpZw3FutygEkT4KyLyp+o7H64r/P8ANE1zXvB3iSx8d+Dbp7PU9MuVura5jxuSWM5GR/EOzA8EcEc1/XZ/wT4/b78I/tE+DodPuJ7ez8T2MCprGiM43grwZ4A3LwP1BGSh+Vugz+CcccNSwtR4mlH3Jb+T/wAmfvfAfE8cVTWGrS9+O395f5r8V8z9I7fTLSQFpIo/TO0f41L/AGZav+7ggycdEjz+HGa9U0TUtP1SJXXyyev3Aa7I2kMWJnwB/Dg4B/KvzSpK5+n0nc8TtfB15cHdKvkx9csOQD+WK+EP2+f2rvCX7J3we1DVoJYzqM0RtbKBW/eT3LjCIvf3bHQAmvub45fFvwx8MvCl14g8Q31pp1rbQvNNPcyrEiogJZizEdAK/hH/AG3P2sdT/a5+N1zr8Esg8O6bLJbaDbtnDx7sNcuP78uMj+6uB619NwtkE8wxCh9hfE/0+Z8vxbxJHLsM5LWctIr9fRf8A+Ytc8Q634+8W6j458VzPdX+pXTXdxNIOWZyeBnsPugc8YqlchCCNuT0wff3q0hgEY8jjjgAjPXv1/z0qWK1Pmea53E/NtPIyBX9MYTCRpwjCKslofzHicRKcnObu29Tmbmx8zkA8YP4jrjt0qlJpbsGkjyd3Cge/t2rtjasSA20dc/h/npTWt44oS7HAX5xn1PHHviu6NLucjkfJnxRhZtZt7DtHC0jjHQscZPTsK8mm090GRnHGT/+sV6zqWoHXvEt7fMAR5nloe2E79e/X8azruygk+YAk5z7E46EV58tZNmMp2PJpEkAywIHcn1p8VzPAw5OOozXbvoKuGlfpu6AEcdxn0xXPXlsqKUj24HT6Dmi2t0VzJn03+yx+3R+1Z+xf4xXxp+zN468Q+Dr3cGnXSblltbjH8NxaPugnXtiRGH0r+un9mb/AIPSfit4S+HkWgftT/CrT/GXiC32IviDwxqI0VblADlri0lhnRZc4OYmVD/cXv8AwwzRKTlQf8KVQYu/XpXHisJSq/xo38zRXWzP/9P+HSC1kzsi+4D16E9jnHSuusNLdCUG0hhggjPTn68VatrBHfcucDACMecHr/nFdfY2i7hgHGeDx6ds1+vLXc8yMepj/YookKqAN2BkAHnoMe3rV62sGC5BGQOoGM1qXMUjSBVQdASe456c/wCNaKRvGykgZ+6cD8QRVclyvQymtFVSqr05GO/tWXdW8RgO4YOeR6H1NdWWR4jG6kjBwGz+lZtxaGRvkzy2NhGB2yaHDqU9jjfAurP4Z8cwrJ8tvdYgb6t90/nj86+w7uyWeMPFjcVznqTj19PavinxLaPC63CAqyEbWHoOhH49K+qPhv4nj8S6Aizgm4hAjlB5ywGQ34j171rhXq4MyjLWzNiGIKgxznPyjI/ziq10w3iBeWYgBVOCPU/0qxqEjW8ojyMsCoH9cenrXnPi7x4vhgf2fYDz9Tmj25PKxZ6EitpuMU3I1W1yDx547t/CdkLNUSe/mX9zb5wsfbc+ORz2rlfhH4/+JngfxTZ/Evw9qN/p+u2k/mWV5auIjArgqwXGdylSQVI5zXnU3g/Wrmd/EF7LLLLMC8zydRu7d/wHYUsnip7SKLTZFkDiVQNvAOflxXhYyiqqcai0fQ7cLi5UpxnB2ad18j9kPB//AAVD/bD8MRQxweNtXkW2DfY1mSKbzmOCfPZ0JZVI4BJ4yKr6z/wUr/a8l2g+P/FKJCkzxf6Uw3STEbt2P4c9AeFz8uK/Py/VNMsLOwYFiI1kZIyWZiQPlwMnkmvPtO1rSddnNrazt5gDDaXYZOfy49s18rPgfLlJLl1+X+R+n0vFzNoq0VD/AMBPQvjb+0r8U/iI0cnxG1rV9ZjhtQN2o3k06gjl0TzGbBYnPOM9M15x4L8Y+GvEAW3s5FhmAAENx8pHHQdufWotf0a2mgkslRXcgfeBbJ7Hn3614hqHw/vLbdqFjMS8fzs6hlIb0HT8a97A5bHCR5KEFY+CzrPsRj67r4qfNL8vRdj7GHmQYikUY43Z9c8DPT9K6KOJU2seg5IB7+n5/wCea+Xfhx8WmhuV8NeMT0PlQXR7ezf0NfTkTeVCIJjlX+ZJh0YduR3r6TD1IzV0eI2yUqufmy2OSB6eoP51xHjvVo9O8MXV4wxlGCHgNk8Dpx1NdtcuUtQg+8527tu4YPUHHP6181/G7X0kaHw9BgFCJZQoyAMfKP55FbVpcsGzOWmp5joAZbfzG5Ytzk4yR2Oa6n7OCfL4AbrtAHPA9awPDYH2by3x8vQHvn06ntXXNCo+cZUcEc8/lj/9VcNOOlzB73IZLJDBiNyUyS3GeR6dPyridT0yN0YRcnrxweSQOPw/xr0OCaERFWUqVbk9efYVhapEshJUc9SO6/rVOnpdCbseX3GmSY+7zjIz1PoeuawZLWVWwRk+pBNesfZlfEmeCOcjB9uCfqD1rBudHaSUugRc9V3EEfWsJR01N4zSP//U/jYgtRGW8vHHIPf+db0dq4BlwTjqPQf571JHbGEAkFNo5U9j6H86juWWNBCp7ZPHX1ya/aIx0uedcrAN5gKEsB823pkf41ZdmCAyHlcfU9mqjAT5mOu/OcnkYH6Yq9I7MFSIhTnHIwDn/JqoolyIixdsKVJUnPHY/n3pxDBy23GVzu7HNDKmcsrKcD7pzjnjnrj8KbLIzuApBIBOCMgen50+QV2c/wCILJJYNqjkkgsAcfTjpWD4W1i/8Hav59sWMTsVdSxwV69PUdq7J1aR9jnB4wh/nj2qePTrdn8xgCBzuQA8H1rJ0tUyTpfFXxGtbXRvO0QeZeXXyxHBzGTxk+3pXmPh7Tj9sOq3zmS4YbneQE5wfX27V29xDaLiKBFChSBuwTt+hNVPJkVdsWAScqTwQB2x6c9qc4OTTbNY3Oo/tW0kXy0C/Ng4OeeOleZa9DpF14j09FjBeW7jXPYcj/Ctvf8AIAFGDlFwTx2z9P61zUdu48ZaVvwd16gznqfX8hWdbValOXY9o17xKmhy6vpsqZutR07+zLCfGfJV5oxcEH+EvBvjBHQOcYODXY/BP4Cah8Qfhz4w8WQXFraReG/D1x4gM1z0/wBB2y+SnTDuw2L149zivPPFFhFrTXEEsp8yOQmK4XCupxjbjvwcYPUVW8M3njax0m68N6nrV0dLuNjXNhCTFBP5TB081c5YBlDAHgsqk5KjHlYnL5zr862OmNZJWFttasG08CNV89ucOr89yPu/jzVe6MklqzkRyqy4GFA5PoOK6Y32g2aEY3FuQ2OQPf8ArWNe3lpeRqA6OFXjaMAe3Hp+Fe2qb2Zz3t1PnDxJ4T+0TNNa4DPuY5xz349PSup+HXxK1Hwm6+HPF4aTT2ysU7fM0J9+5X69K6S6REld2UDGMA5wBxWdNYWN+rR3ATDjqw7Edh/X1FYujZ80NGYqT6nvOqanpen2R1hLhZY1jDW4U/wleAMfezx7/lXxX4mvbnXNYlv5QBvPIPDD2P0r0ZNFtrSJbZZZnSIkRozEogIIyAT1B9OlZF9o0cTFyMptAwDzkcg56981dVyloxylbUydJhnjdJmB2gfKxHVieB9K7dEjdRcbjk53bsAAnnPSuZsA0MpZfuI3TjJ9x/KuiRoAGUnHPI7EcnjgjmpjBpGUWupWZmD7wzEdQBxgE8evPT61lXDJ82Qcc8KTnPQ1tkxtIQVO1mDKNvy478emawNQBaYtIGx1wo4xz781o46EvUaodwyKG5Ybj0+lVDBKZGIYgfTPQmrEVxsjIK4yAzMOSeen4/SlLxyHbCwAAHEhC4B9OPzrNwT0LTtqf//V/kIlRlG9yRgA/j61zF4Wkuj5O4KT279PpXQX4JUlfujjnIyOlU7SydnGASACM9PU/pX7c0eZLXQitrOR8HbtCknceeBUpjKq7SYAycDj5cntXUPCsEAjYkj72Mc57fUVzdxGjsC/diAOevTgmtHC2xPUSMFSW4Yn+7jkfUdx/SqaR5uWPO4ZLE4HP+PrVxBtjPl5Jzweme3P9KoRlhMWz7c9+ef8+1ZvoNl8xLHtYsQM4OBuHP8AjVs42CIZHQbf8KpMzuojUkckgnIGBz6VOH/c5yx4wuBnJHf2+opvsGhXW3/0kNliVyoxk47YyTzUw82XCSFdxGR/T/JppJCjyzz0J/3j79xVoKSQU3FiuOxyfT0APHFNoaXQpNaPskQudyD5SB1yee/QCqyafnxPpDtncLtX3EcYVTnv16Yro7e3n81n2jJPIJGMfp/hTLqGN/E+lO2VAeTIPLZVOMfTmk6ehTemxtahJA891I4VcyjaQPmyB0P1qmgmuAJIuy7CWOfp7Vdihju7YybjgybgWwCBnByf0/GqLtHakp94ZJHOef8APrT5dbl2I3sP7qrjrknv1P8Ak1l3yrtd2eI4yFEXBznuK65GEcBmRc7W2lfTHce34VxusXQYM58vLPuBjGR0yc4/p0pSgRJHJras5Y7ht78ZAGep9sdaSK38wmGD5wAwIXgHjt71YFuxO+YkEZPA6getaEaxpCcD51+UqMgZ9fTPr1qbGUUYtwkqMNuQQNy88EfywMd/8K5bVn35eNQeOcEgggdB25rsrz5LUI4xxkcgtuwcDjPXt9K4bUDmMs3Lkjr02549e1TK1hSt0RCJg+V5JyNznHT6881owJsjKytycldgHqep/wA8VkwlVO3OAeQQMj9MVoRpJcJkkMe64zkdvSpirkSJd0CjG7cAMA9GweflPT86zZnInWRFBwcjeOAOfp6015GDr5m4EYHHbHpj2qjD+9kcbzwTnng9OQOOv1pRSY2OmKDCDaOD8q8t2xnP5VSe3WRudxwo+7gc9+pHFX5CrocD23k4OPyzxT0tyUDZCemSeR+FEkwirn//1v5F5YWZ1yAQSFHbjoe3UVp2Viyj/aY8k5x0x+nSrg08zSbUXnGBxyMfj16DrW9FaoqKhxuJwpPJyo5AH+fpX7tGPc8uUuhy2ps0MIB5LcAjuB+f41x+FLqyY5ByuOMdSB/jXXa3iNMO4YYO0L1I71w9mzST75BuDfN35B4GeuKJ6MgtgyGNs7uSWx1xnH4etUiCzkoME9Sc8jOOhrc8iJ4QQoVeFyecZ/L+VYMsUn2gKCu1OBnjjv6n6VDj1KLibVYIR846E+55zketWA4KnYxKr3GSASePrVUugbAcbSCpb1OOMDqaliYu4UAkgbcZ5+oz3A5p9gJYGIlBdduR6ZOP6CteKJlkAhB3DJAHGW9MY6c1nxZVkCKTsOM+3/666LTFE0m/f8zcEtkA4zkfpTilexVurNGzt24kcbgOxPOPX2rnL2FX8c6ZEuU2RXMu3PXav69a7uK3JXkYJxuPUHHTt/LNeZ6wf+LlWKRLnGn3JUkd8DNFVaJegmaUNxcm0eJmZiHYAlccA9Pp3zWXHPNLdliWA4BOAcGrd3FcSCNYklVAoO5xwzA8nrnGKIrFREZFZdwYqBzz9BUJNlNlua4ZYSpfJB3HHVsnOSe4z/8AXrDuPKnyJdoO7I8voOO/v1zV7Dy8Mzg7sMO4P04HFQJD+8cxJEFyACmCMAdx0z696prYT7mWImDbD6FmJ46j/PtS3AUsQckBQoc9s98CthLVGwfmyFJzjjn2yeKo3VuY2PX7uckjHXr06U1Cy0El0OWv5VIaInjbgMAOn49cVw15tn/cxDHG7J5II9a72+AGQCu7+Ij3z16jjvXGXccm4Z+Zhnktj9On/wBfrWUjN2MezZ1J6gEEHB9vTit21bCKY2Zm52HdnCn149Kx4rS4eXAwFHzMAc9egGP61vLGyByqsA4BGQM4POBg8gfnUxi7bE7GLdp5beZnHy9sj/8AV6CsUMLaVQo3YUMxJxuLcnj9P1rUDRhcoVVhkqHU7Rkn6cevvWOqvE2Ywu/eHHGAT7jJPPpipsS13NIykQEs2Ap3FdpPHH547VNGVlG4GReBxGvA69etVgNjsTwpX7xHOd3FaMNv5yZf5cHAJXGfyptaaGh//9f+WCCBWCnd06kDH61cZI1iAB6fdB5+bOOgFWEt0j4I4Ude57jJ/wA4qG7kWGGSXAXGcFuM59T/AEr96PJPKfF979mXygvBbPzDp9DXH6QftMgDE5dwT83/ANbBqXXpje3u3ezYPAHqa3dAs496jafl5PBz71z7yGo66GzcRtHb+Wp6D5c9wO5z71zM00IQEYBHByOhHJ+bPtXW6sVCM4K8ZXoOnp9ciuDMxaU+WMgHg4wec5yPbt61pNW2G5Es1w6R7U3Y5xjBGD6kjNPhkZWLg8Lg4bBJB+gNQSqRF5m3B/vc96s2kbKfmDHJzjp14/kKz2d0K5tbhKNqDn72DnpjPX/69ddpqLLFCGJfAJO45I7Y9RXIWqSSykc5OAc98Z+noK73S0jIKLGcs4Lvnq3X1z+P4VrFWKctDVjiSPuX77SCcbu3HvxzXlGtypD8TtPeR8AWVwCvtgdvXNevuw5cMAScOCMbuPzHtXiXiAE/FHTiyJgWU5x0yOOODmivoreaIg+51ReKJHlLoVLE/KxbOOxHbrSCWC5i84gKVGRkn/OfTtRHAktq0u6H5mKqqDaVbpg59D3qhFBLC5HLdQNp6Drk9uf8+lMv5FbUrmGLhD82T6Y55J9T+NQWkoVcPHEG3E5B4JwOvfP1q2LPzEEk+WCPtDkfez2z27U5tNIYyxRpsDZBRsk49fepSe479ESSSRsn3lI24JHXA7fTNYUx85iwwAM5j/T1wB+NbYRowMbeu5sA8kZ6DnH1rCnAG4Ddkr3x/KqYn6nL3m3eIhhsklTkdB71zl1HK05TcjZxuI4wAeucce9dDeJ91iOpO452nI6ZGOn6ViG3w2XPBQbd3Iz6Z9qwcSG9SFLZmfLucZxI23gf/r9atzRsloWU5UjbyMfTk45/ClRCOVGQQODgEe5znP1pk0Zgi6EFuCW55Oev+fSmrLYhnOXxWRiFZcBcgAHjnqR+FY080yzjcq4yGBHIzjkE9x+FdJcKcyOuzcAF55OPfoPpxXL3cW+fIddwHY5yORx6+nFZuPVBLRGvZhGQ+Wu0u/zFOBkZ6g/pWxDiMEKqn5jnecYPcdOayLKOWRTk7imNpU9vrge3FdJbr5G4MeCeD0/lWqSS1JV9kf/Q/l+uP+Pz/gK/+jRXO6/0uv8Arq38zXRXH/H5/wABX/0aK53X+l1/11b+Zr96Xwo8z7TPng/8hN/+uy/zr0LS/wDWn/eH8lrz0/8AITf/AK7L/OvQtL/1p/3h/Ja5KXxEx2Zav/8AVL9G/nXGXf8Ax/H/AK7J/Wuzv/8AVL9G/nXGXf8Ax/H/AK7J/WumpuvUC3D98/Q0th9xv97+hpIfvn6GlsPuN/vf0NRS+Fmc9zoE/wCPk/7v9RXc23/Hiv1T/wBBFcMn/Hyf93+orubb/jxX6p/6CK6Yblz2Zdm/4+E/66L/AErxzVP+SrWv/Xi/8lr2Ob/j4T/rov8ASvHNU/5Kta/9eL/yWuev+q/ND6x/rud/pv8AyCx/vD+RrIg+6v8A2y/9CatfTf8AkFj/AHh/I1kQfdX/ALZf+hNQtv67G09v67l+1/1j/wDAv5GszQv9Zdf7y1p2v+sf/gX8jWZoX+suv95a0jug+yyxf/8AHxcf7r/1rj7z/j2/AfzrsL//AI+Lj/df+tcfef8AHt+A/nUy2+78zEyj/qV/3k/rXMyf6mL/AK7p/WumP+pX/eT+tczJ/qYv+u6f1rml1+Qnuincf8fK/R//AEZTda6xf9dJf5mnXH/Hyv0f/wBGU3WusX/XSX+Zrf8AzRn1kZsX/H+n/XEfyauen/4/H/3E/wDZa6GL/j/T/riP5NXPT/8AH4/+4n/stYS6jrbm5p33o/8Arkn/AKEas65/x8f8Df8ApVbTvvR/9ck/9CNWdc/4+P8Agb/0rSQo/Az/2Q=="></div>
+      </div>
+    </div>
+  </div>
+  <section class="wash section" id="research">
+    <div class="wrap">
+      <div class="byline"><h2>Selected research</h2><a class="textlink" href="#publications">All publications<svg class="i " aria-hidden="true"><use href="#down"/></svg></a></div>
+      <div class="projects">
+        <article class="project">
+  <div class="art emotion"><canvas id="emotion" aria-hidden="true"></canvas></div>
+  <div class="venue">Interspeech 2026</div>
+  <h3>Emotion in synthetic speech</h3>
+  <p>How do you make a cheerful sentence sound sad? We adjust the strength of emotion guidance when the words and the intended tone disagree.</p>
+  <div class="resources"><a href="https://www.isca-archive.org/interspeech_2026/peng26g_interspeech.html" target="_blank" rel="noopener">Paper<svg class="i " aria-hidden="true"><use href="#out"/></svg></a><a href="https://pengyizhou.github.io/Emotional_tts_demo/" target="_blank" rel="noopener">Audio samples<svg class="i " aria-hidden="true"><use href="#out"/></svg></a></div>
+</article>
+        <article class="project">
+  <div class="art duplex"><canvas id="duplex" aria-hidden="true"></canvas></div>
+  <div class="venue">Interspeech 2025</div>
+  <h3>FD-Bench</h3>
+  <p>What happens when you interrupt a voice assistant? FD-Bench tests whether it stops, responds to the interruption, and picks up the conversation.</p>
+  <div class="resources"><a href="https://www.isca-archive.org/interspeech_2025/peng25b_interspeech.html" target="_blank" rel="noopener">Paper<svg class="i " aria-hidden="true"><use href="#out"/></svg></a><a href="https://pengyizhou.github.io/FD-Bench/" target="_blank" rel="noopener">Demo<svg class="i " aria-hidden="true"><use href="#out"/></svg></a><a href="https://github.com/pengyizhou/FD-Bench" target="_blank" rel="noopener">Code<svg class="i " aria-hidden="true"><use href="#out"/></svg></a></div>
+</article>
+        <article class="project">
+  <div class="art asr"><canvas id="asr" aria-hidden="true"></canvas></div>
+  <div class="venue">MLC-SLM Workshop 2025</div>
+  <h3>Multilingual recognition</h3>
+  <p>A later turn can clarify an earlier word. We revisit each transcript using the turns on both sides, across conversations in eleven languages.</p>
+  <div class="resources"><a href="https://www.isca-archive.org/mlcslm_2025/peng25b_mlcslm.html" target="_blank" rel="noopener">Paper<svg class="i " aria-hidden="true"><use href="#out"/></svg></a></div>
+</article>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section" id="publications">
+    <div class="pubhead"><h2>Publications</h2><div class="textlink"><a href="https://scholar.google.com/citations?user=UwxLEmwAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="i " aria-hidden="true"><use href="#out"/></svg></a></div></div>
+    <div class="filters">
+      <div class="seg" role="group" aria-label="Filter works">
+        <button data-filter="0" aria-pressed="true">All <span id="count0"></span></button><button data-filter="1" aria-pressed="false">First author <span id="count1"></span></button><button data-filter="2" aria-pressed="false">Published <span id="count2"></span></button><button data-filter="3" aria-pressed="false">Preprints <span id="count3"></span></button>
+      </div>
+      <label class="searchbox"><svg class="i " aria-hidden="true"><use href="#search"/></svg><input type="search" id="q" placeholder="Title, author or venue" aria-label="Search publications"></label>
+      <select id="year" aria-label="Publication year"><option value="">All years</option></select>
+    </div>
+    <div id="works"></div>
+    <button id="more" class="more" aria-controls="works"></button>
+    <div id="status" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+    <noscript><a href="https://scholar.google.com/citations?user=UwxLEmwAAAAJ">View the publication list on Google Scholar ↗</a></noscript>
+  </section>
+  <section class="wash section" id="background">
+    <div class="wrap">
+      <div class="byline"><h2>Background</h2><button class="textlink" id="print">Print CV <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6z"/></svg></button></div>
+      <div class="history">
+        <div><h3>Research experience</h3><dl>
+        <dt>Sep 2024 – Present</dt><dd><b>Research Engineer II</b>Nanyang Technological University · ANGEL</dd>
+        <dt>Jan 2023 – Aug 2024</dt><dd><b>Research Engineer</b>National University of Singapore</dd>
+        <dt>Jul 2022 – Dec 2022</dt><dd><b>Service Contractor</b>Abax AI, Singapore</dd>
+        <dt>Jun 2021 – Jun 2022</dt><dd><b>International Intern</b>National University of Singapore</dd>
+        <dt>Oct 2020 – Sep 2021</dt><dd><b>International Intern</b>Nanyang Technological University, Singapore</dd>
+        </dl></div>
+        <div><h3>Education</h3><dl>
+        <dt>Jan 2025 – Present</dt><dd><b>PhD student in Computer Science</b>College of Computing and Data Science<br>Nanyang Technological University, Singapore</dd>
+        <dt>Sep 2019 – Jun 2022</dt><dd><b>Master’s in Information and Communication Engineering</b>Xinjiang University</dd>
+        <dt>Sep 2015 – Jun 2019</dt><dd><b>Bachelor’s in Electronics and Information Engineering</b>Xinjiang University</dd>
+        </dl>
+        <h3 style="margin-top:33px">Applied research</h3>
+        <p class="applied">At NUS, I built speech recognition systems for clinical conversations and for speakers switching between English, Mandarin, and Malay. I also helped run a research cluster with more than 90 GPUs.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap contact" id="contact">
+    <h2>Get in touch</h2>
+    <a class="mail" href="mailto:peng.yizhou@ntu.edu.sg">peng.yizhou@ntu.edu.sg <svg class="i " aria-hidden="true"><use href="#out"/></svg></a>
+  </section>
+</main>
+<footer class="wrap foot"><span>© 2026 Yizhou Peng</span><a href="#top">Back to top<svg class="i " aria-hidden="true"><use href="#up"/></svg></a></footer>
+<script>
+'use strict';
+// Add new entries to the start of this list. Use "arXiv" for preprints.
+
+const papers = [
+  {"year":2026,"venue":"EMNLP Findings","title":"Proactive for Uncertainty: Cause-Aware Error Diagnosis and Interactive Clarification for Spoken Dialogue Systems","authors":"Yizhou Peng, Ziyang Ma, Changsong Liu, Yi-Wen Chao, Xie Chen, Eng Siong Chng","url":"https://aclanthology.org/2026.findings-emnlp.2332/"},
+  {"year":2026,"venue":"Interspeech","title":"Cross-modal Consistency Guidance for Robust Emotion Control in Auto-Regressive TTS Models","authors":"Yizhou Peng, Yukun Ma, Chong Zhang, Yi-Wen Chao, Chongjia Ni, Bin Ma, Eng Siong Chng","url":"https://www.isca-archive.org/interspeech_2026/peng26g_interspeech.html"},
+  {"year":2026,"venue":"Interspeech","title":"Prosodic Boundary-Aware Streaming Generation for LLM-Based TTS with Streaming Text Input","authors":"Changsong Liu, Tianrui Wang, Ye Ni, Yizhou Peng, Eng Siong Chng","url":"https://www.isca-archive.org/interspeech_2026/liu26i_interspeech.html"},
+  {"year":2026,"venue":"Interspeech","title":"Language-Aware Distillation for Multilingual Instruction-Following Speech LLMs with ASR-Only Supervision","authors":"Shreyas Gopal, Donghang Wu, Ashutosh Anshul, Yeo Yue Heng, Yizhou Peng, Haoyang Li, Hexin Liu, Eng Siong Chng","url":"https://www.isca-archive.org/interspeech_2026/gopal26_interspeech.html"},
+  {"year":2026,"venue":"Interspeech","title":"Improving Code-Switching ASR with Code-Mixing Guided Synthetic Speech","authors":"Yeo Yue Heng, Haoyang Li, Yizhou Peng, Shreyas Gopal, Hexin Liu, Leibny Paola Garcia-Perera, Sailor Hardik, Jeremy H. M. Wong, Eng Siong Chng","url":"https://www.isca-archive.org/interspeech_2026/heng26_interspeech.html"},
+  {"year":2026,"venue":"Interspeech","title":"POTSA: A Cross-Lingual Speech Alignment Framework for Speech-to-Text Translation","authors":"Xuanchen Li, Chenrui Cui, Tianrui Wang, Meng Ge, Zikang Huang, Yizhou Peng, Jin Li, Yuheng Lu, Yu Jiang, Nyima Tashi, Longbiao Wang, Jianwu Dang","url":"https://www.isca-archive.org/interspeech_2026/li26k_interspeech.html"},
+  {"year":2026,"venue":"ACL","title":"Evaluating the Expressive Appropriateness of Speech in Rich Contexts","authors":"Tianrui Wang, Ziyang Ma, Yizhou Peng, Haoyu Wang, Zhikang Niu, Zikang Huang, Yihao Wu, Yi-Wen Chao, Yu Jiang, Yuheng Lu, Guanrou Yang, Xuanchen Li, Hexin Liu, Chunyu Qiang, Cheng Gong, Yifan Yang, Tianchi Liu, Junyu Wang, Nana Hou, Meng Ge, Fuming You, Yang Wei, Zhongqian Sun, Hu Haifeng, Xiaobao Wang, Eng Siong Chng, Xie Chen, Longbiao Wang, Jianwu Dang","url":"https://aclanthology.org/2026.acl-long.411/"},
+  {"year":2026,"venue":"ICASSP","title":"Evaluating Bias in Spoken Dialogue LLMs for Real-World Decisions and Recommendations","authors":"Yihao Wu, Tianrui Wang, Yizhou Peng, Yi-Wen Chao, Xuyi Zhuang, Xinsheng Wang, Shunshun Yin, Ziyang Ma","url":"https://arxiv.org/abs/2510.02352"},
+  {"year":2026,"venue":"IALP","title":"Self-Guided Data Selection for Budget-Limited ASR Adaptation","authors":"J Liu, M Wu, C Liu, Yizhou Peng, H Liu, ES Chng","url":"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UwxLEmwAAAAJ&citation_for_view=UwxLEmwAAAAJ:j3f4tGmQtD8C"},
+  {"year":2026,"venue":"IEEE TWC","title":"Spatiotemporal-Attention-Based Channel Prediction for UAV-RIS-Assisted LEO Satellite MIMO Communications","authors":"Mingyi Wang, Yizhou Peng, Ruofei Ma, Gongliang Liu, Weixiao Meng, Carla Fabiana Chiasserini, Roberto Garello","url":"https://doi.org/10.1109/TWC.2025.3630206"},
+  {"year":2026,"venue":"arXiv","title":"Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition","authors":"Donghang Wu, Yizhou Peng, Aulia Adila, Kunat Pipatanakul, Anocha Sutaveephamochanon, Yixian Tan, Jonathan Heng, Eng-Siong Chng","url":"https://arxiv.org/abs/2612.12673"},
+  {"year":2026,"venue":"arXiv","title":"Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal Vocalizations","authors":"Guoqiang Hu, Yizhou Peng, Changsong Liu, Yi-Wen Chao, Yuxi Wang, Yihao Wu, Mengjun Wu, Qianen Zhang, Chenyang Lyu, Eng Siong Chng","url":"https://arxiv.org/abs/2611.35660"},
+  {"year":2026,"venue":"arXiv","title":"Heard Enough to Act: Early Tool Calling in Spoken Dialogue Systems","authors":"Yizhou Peng, Donghang Wu, Hexin Liu, Eng Siong Chng","url":"https://arxiv.org/abs/2610.34653"},
+  {"year":2026,"venue":"arXiv","title":"Integrate the Reward, Don't Sample It: Window Likelihood for Interruptions and Backchannels in Full-Duplex Speech Models","authors":"Guoqiang Hu, Lichao Zhang, Yizhou Peng, Yuhao Luo, Haifeng Hu, Zhongqian Sun, Wei Yang, Eng Siong Chng","url":"https://arxiv.org/abs/2610.35581"},
+  {"year":2026,"venue":"arXiv","title":"Beyond Textual Chain-of-Thought: JEPA-Conditioned Latent Reasoning for Large Audio Language Models","authors":"Donghang Wu, Haoyang Zhang, Yizhou Peng, Shreyas Gopal, Yi-Wen Chao, Chen Chen, Hexin Liu, William Tjhi, Eng-Siong Chng","url":"https://arxiv.org/abs/2609.34407"},
+  {"year":2026,"venue":"arXiv","title":"GigaSpeechBench: A Real-World Multilingual Speech-to-Text Benchmark","authors":"Yujie Tu, Yifan Yang, Tianrui Wang, Yanqiao Zhu, Guodong Lin, Mingchen Shao, Haoran Wang, Junzhe Liu, Yuxiang Fu, Yizhou Peng, Changsong Liu, Peng Wang, Zhikang Niu, Yunchong Xiao, Haolong Zheng, Xiuwen Zheng, Xulin Fan, Wei-Qiang Zhang, Lei Xie, Longbiao Wang, Eng-Siong Chng, Jiajun Zhang, Kele Xu, Jianwei Yu, Binbin Zhang, Jiayu Du, Wupeng Wang, Zhigao Chen, Yunlong Wu, Guoguo Chen, Xipeng Qiu, Mark Hasegawa-Johnson, Kai Yu, Zhifu Gao, Xiangang Li, Xie Chen","url":"https://arxiv.org/abs/2606.28884"},
+  {"year":2026,"venue":"arXiv","title":"DuplexSLA: A Full-Duplex Spoken Language Model with Synchronized Speech, Language, and Action","authors":"Haoyang Zhang, Jun Chen, Donghang Wu, Yuxin Li, Yuxin Zhang, Xiangyu Tony Zhang, Che Liu, Qingjian Lin, Yizhou Peng, Hexin Liu, Eng Siong Chng, Chao Yan, Boyong Wu, Yechang Huang, Xuerui Yang, Fei Tian","url":"https://arxiv.org/abs/2605.20755"},
+  {"year":2025,"venue":"Interspeech","title":"FD-Bench: A Full-Duplex Benchmarking Pipeline Designed for Full Duplex Spoken Dialogue Systems","authors":"Yizhou Peng, Yi-Wen Chao, Dianwen Ng, Yukun Ma, Chongjia Ni, Bin Ma, Eng Siong Chng","url":"https://www.isca-archive.org/interspeech_2025/peng25b_interspeech.html"},
+  {"year":2025,"venue":"Interspeech","title":"A-SMiLE: Affective Sparse Mixture-of-Experts Adapter with Multi-Task Learning for Spoken Dialogue Models","authors":"Yi-Wen Chao, Yizhou Peng, Dianwen Ng, Yukun Ma, Chongjia Ni, Eng Siong Chng","url":"https://doi.org/10.21437/Interspeech.2025-756"},
+  {"year":2025,"venue":"Interspeech","title":"Adapting Whisper for Parameter-efficient Code-Switching Speech Recognition via Soft Prompt Tuning","authors":"Hongli Yang, Yizhou Peng, Hao Huang, Sheng Li","url":"https://doi.org/10.21437/Interspeech.2025-2549"},
+  {"year":2025,"venue":"Interspeech","title":"Language-Aware Prompt Tuning for Parameter-Efficient Seamless Language Expansion in Multilingual ASR","authors":"Hongli Yang, Sheng Li, Hao Huang, Ayiduosi Tuohan, Yizhou Peng","url":"https://doi.org/10.21437/Interspeech.2025-1875"},
+  {"year":2025,"venue":"MLC-SLM Workshop","title":"Bi-directional Context-Enhanced Speech Large Language Models for Multilingual Conversational ASR","authors":"Yizhou Peng, Hexin Liu, Eng Siong Chng","url":"https://www.isca-archive.org/mlcslm_2025/peng25b_mlcslm.html"},
+  {"year":2025,"venue":"MLC-SLM Workshop","title":"NTU Speechlab LLM-Based Multilingual ASR System for Interspeech MLC-SLM Challenge 2025","authors":"Yizhou Peng, Bin Wang, Yi-Wen Chao, Ziyang Ma, Haoyang Zhang, Hexin Liu, Xie Chen, Eng Siong Chng","url":"https://doi.org/10.21437/MLCSLM.2025-7"},
+  {"year":2025,"venue":"APSIPA ASC","title":"Zero-shot Context Biasing with Trie-based Decoding using Synthetic Multi-Pronunciation","authors":"Changsong Liu, Yizhou Peng, Eng Siong Chng","url":"https://arxiv.org/abs/2508.17796"},
+  {"year":2025,"venue":"APSIPA ASC","title":"Improving Code-Switching Speech Recognition with TTS Data Augmentation","authors":"Yue Heng Yeo, Yuchen Hu, Shreyas Gopal, Yizhou Peng, Hexin Liu, Eng Siong Chng","url":"https://arxiv.org/abs/2601.00935"},
+  {"year":2024,"venue":"APSIPA ASC","title":"Optimizing Multi-Speaker Speech Recognition with Online Decoding and Data Augmentation","authors":"Yizhou Peng, Eng Siong Chng","url":"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UwxLEmwAAAAJ&citation_for_view=UwxLEmwAAAAJ:M3ejUd6NZC8C"},
+  {"year":2024,"venue":"APSIPA ASC","title":"Adapting OpenAI's Whisper for Speech Recognition on Code-Switch Mandarin-English SEAME and ASRU2019 Datasets","authors":"Yuhang Yang, Yizhou Peng, Hao Huang, Eng Siong Chng, Xionghu Zhong","url":"https://arxiv.org/abs/2311.17382"},
+  {"year":2024,"venue":"Interspeech","title":"ED-sKWS: Early-Decision Spiking Neural Networks for Rapid, and Energy-Efficient Keyword Spotting","authors":"Zeyang Song, Qianhui Liu, Qu Yang, Yizhou Peng, Haizhou Li","url":"https://doi.org/10.21437/Interspeech.2024-1609"},
+  {"year":2024,"venue":"ISCSLP","title":"Bridging Speech and Text: Enhancing ASR with Pinyin-to-Character Pre-training in LLMs","authors":"Yuhang Yang, Yizhou Peng, Eng Siong Chng, Xionghu Zhong","url":"https://arxiv.org/abs/2409.16005"},
+  {"year":2023,"venue":"Interspeech","title":"Self-supervised Learning Representation based Accent Recognition with Persistent Accent Memory","authors":"Rui Li, Zhiwei Xie, Haihua Xu, Yizhou Peng, Hexin Liu, Hao Huang, Eng Siong Chng","url":"https://doi.org/10.21437/Interspeech.2023-1702"},
+  {"year":2023,"venue":"ACIIDS","title":"Adapting Code-Switching Language Models with Statistical-Based Text Augmentation","authors":"Chaiyasait Prachaseree, Kshitij Gupta, Thi-Nga Ho, Yizhou Peng, Kyaw Zin Tun, Eng Siong Chng, G. S. S. Chalapthi","url":"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UwxLEmwAAAAJ&citation_for_view=UwxLEmwAAAAJ:kNdYIx-mwKoC"},
+  {"year":2022,"venue":"ICASSP","title":"Minimum Word Error Training for Non-Autoregressive Transformer-Based Code-Switching ASR","authors":"Yizhou Peng, Jicheng Zhang, Haihua Xu, Hao Huang, Eng Siong Chng","url":"https://doi.org/10.1109/ICASSP43922.2022.9746830"},
+  {"year":2022,"venue":"ICASSP","title":"Mining Hard Samples Locally and Globally for Improved Speech Separation","authors":"Kai Wang, Yizhou Peng, Hao Huang, Ying Hu, Sheng Li","url":"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UwxLEmwAAAAJ&citation_for_view=UwxLEmwAAAAJ:8k81kl-MbHgC"},
+  {"year":2022,"venue":"arXiv","title":"Internal Language Model Estimation based Language Model Fusion for Cross-Domain Code-Switching Speech Recognition","authors":"Yizhou Peng, Yufei Liu, Jicheng Zhang, Haihua Xu, Yi He, Hao Huang, Eng Siong Chng","url":"https://arxiv.org/abs/2207.04176"},
+  {"year":2022,"venue":"arXiv","title":"Intermediate-layer output Regularization for Attention-based Speech Recognition with Shared Decoder","authors":"Jicheng Zhang, Yizhou Peng, Haihua Xu, Yi He, Eng Siong Chng, Hao Huang","url":"https://arxiv.org/abs/2207.04177"},
+  {"year":2021,"venue":"Interspeech","title":"E2E-Based Multi-Task Learning Approach to Joint Speech and Accent Recognition","authors":"Jicheng Zhang, Yizhou Peng, Van Tung Pham, Haihua Xu, Hao Huang, Eng Siong Chng","url":"https://doi.org/10.21437/Interspeech.2021-1495"},
+  {"year":2021,"venue":"APSIPA ASC","title":"Multilingual Approach to Joint Speech and Accent Recognition with DNN-HMM Framework","authors":"Yizhou Peng, Jicheng Zhang, Haobo Zhang, Haihua Xu, Hao Huang, Sheng Li, Eng Siong Chng","url":"https://www.apsipa.org/proceedings/2021/pdfs/0001043.pdf"},
+  {"year":2020,"venue":"Technical report","title":"The NTU-XJU System for the AP20-OLR Challenge","authors":"Jicheng Zhang, Yizhou Peng, Haobo Zhang, Haihua Xu, Hao Huang, Eng Siong Chng","url":"https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UwxLEmwAAAAJ&citation_for_view=UwxLEmwAAAAJ:KlAtU1dfN6UC"}
+];
+const $ = id => document.getElementById(id);
+const root = document.documentElement;
+const isDark = () => root.dataset.theme === 'dark';
+const icon = name => '<svg class="i" aria-hidden="true"><use href="#'+name+'"/></svg>';
+const filters = [
+  () => true,
+  p => p.authors.startsWith('Yizhou Peng,'),
+  p => !['arXiv','Technical report'].includes(p.venue),
+  p => p.venue === 'arXiv'
+];
+let selected = 0, expanded = false;
+const buttons = [...document.querySelectorAll('[data-filter]')];
+const normalize = s => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').trim();
+const paperText = papers.map(p=>normalize([p.title,p.authors,p.year,p.venue,p.venue==='IEEE TWC'?'IEEE Transactions on Wireless Communications':''].join(' ')));
+for(const year of new Set(papers.map(p=>p.year))) $('year').add(new Option(year,year));
+const esc = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+function entry(p,print){
+  const names = p.authors.split(', ');
+  let authors = p.authors;
+  if(names.length>9 && !print) authors = names.slice(0,Math.max(5,names.indexOf('Yizhou Peng')+1)).join(', ')+', et al.';
+  const pre = p.venue==='arXiv';
+  return '<article class="pub"><div class="venue"><b class="'+(pre?'pre':'')+'">'+
+    (pre?'arXiv preprint':esc(p.venue))+'</b>'+p.year+'</div><div><h3>'+
+    '<a class="titlelink" href="'+esc(p.url)+'" target="_blank" rel="noopener">'+esc(p.title)+'</a></h3>'+
+    '<p>'+esc(authors).replace('Yizhou Peng','<strong>Yizhou Peng</strong>')+'</p></div>'+
+    '<span class="jump">'+icon('out')+'</span></article>';
+}
+function render(print=false){
+  const words = normalize($('q').value).split(' ');
+  const subset = papers.filter((p,i)=>(!$('year').value || p.year===Number($('year').value)) && words.every(w=>paperText[i].includes(w)));
+  buttons.forEach((b,i)=>{
+    b.setAttribute('aria-pressed',i===selected);
+    $('count'+i).textContent=subset.filter(filters[i]).length;
+  });
+  const results = print?papers:subset.filter(filters[selected]);
+  const shown = expanded || print ? results : results.slice(0,6);
+  $('works').innerHTML = shown.map(p=>entry(p,print)).join('') || '<p class="empty">No matching works. Try another year, title, or author.</p>';
+  $('status').textContent = 'Showing '+shown.length+' of '+results.length+' results';
+  $('more').hidden = results.length<=6;
+  $('more').innerHTML = expanded ? 'Show fewer '+icon('up') : 'Show all '+results.length+' works '+icon('down');
+  $('more').setAttribute('aria-expanded',String(expanded));
+}
+function refresh(){expanded=false;render()}
+buttons.forEach((b,i)=>b.onclick=()=>{selected=i;refresh()});
+$('q').oninput=refresh;
+$('year').onchange=refresh;
+$('more').onclick=()=>{
+  expanded=!expanded;render();
+  if(!expanded) $('publications').scrollIntoView();
+  else $('works').children[6].querySelector('a').focus({preventScroll:true});
+};
+$('print').onclick=()=>window.print();
+window.addEventListener('beforeprint',()=>render(true));
+window.addEventListener('afterprint',()=>render());
+render();
+
+// The line art is schematic. No recordings or external assets are loaded.
+function surface(id,w,h){
+  const c=$(id), d=Math.min(3,window.devicePixelRatio||1);
+  c.width=Math.max(1,Math.round(c.clientWidth*d));
+  c.height=Math.max(1,Math.round(c.clientHeight*d));
+  const g=c.getContext('2d');
+  g.scale(c.width/w,c.height/h);
+  return g;
+}
+const gauss=(x,m,s)=>Math.exp(-(((x-m)/s)**2));
+const {sin,cos,PI}=Math;
+function line(g,x1,y1,x2,y2){
+  g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke();
+}
+function dot(g,x,y,r,color){
+  g.beginPath();g.arc(x,y,r,0,2*PI);g.fillStyle=color;g.fill();
+}
+function portraitArt(){
+  const g=surface('wave',640,380), dark=isDark();
+  const fade = g.createLinearGradient(0,0,640,0);
+  const blue = dark?'#90b7ff':'#234eff', cyan = dark?'#5ddde3':'#00a8bc';
+  for(const [stop,color] of [[0,blue+'00'],[.1,blue],[.34,dark?'#b3a4ff':'#514bef'],[.55,blue],[.8,dark?'#67bfff':'#1562ec'],[.94,cyan],[1,cyan+'00']]) fade.addColorStop(stop,color);
+  for(let i=0;i<32;i++) for(let j=0;j<18;j++){
+    const x=i*20+10, y=j*20+20;
+    g.globalAlpha=.37*Math.pow(sin(PI*x/640)*sin(PI*y/380),.6);
+    dot(g,x,y,.95,dark?'#809bd4':'#9db4de');
+  }
+  g.globalAlpha=1;
+  g.strokeStyle=dark?'#91acfe38':'#4566cc26';g.lineWidth=1;
+  const radius=640/($('wave').clientWidth||640)*document.querySelector('.portrait').clientWidth/2;
+  const ring=Math.min(153,radius+26);
+  g.beginPath();g.arc(326,190,ring,0,2*PI);g.stroke();
+  g.setLineDash([1.2,5.3]);g.beginPath();g.arc(326,190,ring+16,0,2*PI);g.stroke();g.setLineDash([]);
+  g.strokeStyle=fade;g.lineWidth=1.1;
+  for(let n=0;n<59;n++){
+    const u=n/58, v=u-.5;
+    g.globalAlpha=.47+.26*Math.abs(v);
+    g.beginPath();
+    for(let x=0;x<=640;x+=1.5){
+      const env=gauss(x,163,87)+.93*gauss(x,485,93);
+      const a=(x-133)/28;
+      const longWave=sin(a+v*3.67+.41*sin(a*.52))*69+sin(a*1.89-v*1.81+1.3)*25;
+      const fine=sin(a*.52-2.5*v+.1)*28+sin(2.4*a+v)*5;
+      const y=190+env*(longWave+fine+v*57)+sin(x*.038+u*2.1)*7+v*12;
+      if(!x)g.moveTo(x,y);else g.lineTo(x,y);
+    }
+    g.stroke();
+  }
+  g.globalAlpha=1;
+  for(const a of [-1.21,2.09]){
+    const x=326+ring*cos(a),y=190+ring*sin(a);
+    dot(g,x,y,7,dark?'#1c3461':'#e3ecff');dot(g,x,y,3.9,blue);
+  }
+}
+function projectArt(){
+  const w=400,h=165;
+  let g=surface('emotion',w,h);
+  const grid=(color)=>{
+    for(let i=0;i<w;i+=16) for(let j=0;j<h;j+=16)dot(g,i+8,j+4,.8,color);
+  };
+  grid('#506ad33d');
+  g.lineWidth=2.1;g.lineCap='round';
+  for(let x=16;x<384;x+=3.6){
+    const env=gauss(x,72,17)*16+gauss(x,128,28)*47+gauss(x,188,13)*28+gauss(x,239,32)*23+gauss(x,305,21)*37+gauss(x,347,12)*9;
+    const y=1+env*(.55+.22*sin(x*.73)+.23*cos(x*.29));
+    g.strokeStyle='#5179f6b8';line(g,x,96-y,x,96+y);
+  }
+  function pitch(x){return 70-39*gauss(x,108,59)+11*gauss(x,180,52)-27*gauss(x,289,41)+4*sin(x/28)}
+  g.lineWidth=2.65;g.strokeStyle='#2043bd';g.beginPath();
+  for(let x=26;x<376;x++)g.lineTo(x,pitch(x));g.stroke();
+  for(const x of [51,108,187,290,356]){
+    dot(g,x,pitch(x),5.4,'#fff');dot(g,x,pitch(x),3.35,'#244fdc');
+  }
+  g=surface('duplex',w,h);grid('#0e8c8e35');
+  g.lineWidth=2.65;g.lineCap='round';
+  for(let row=0;row<2;row++){
+    g.strokeStyle=row?'#0e877e':'#226aa4';
+    const y=row?113:54;
+    for(let x=27;x<377;x+=4.25){
+      const env=row?gauss(x,203,12)*17+gauss(x,273,22)*35+gauss(x,316,16)*21+gauss(x,346,10)*10:gauss(x,62,14)*17+gauss(x,113,25)*34+gauss(x,164,16)*23+gauss(x,215,19)*25+gauss(x,250,11)*10;
+      const a=.5+env*(.66+.22*sin(x*.99)+.12*cos(x*.37));
+      line(g,x,y-a,x,y+a);
+    }
+  }
+  g.setLineDash([3,4]);g.lineWidth=1.5;g.strokeStyle='#1876758c';line(g,193,20,193,145);line(g,264,20,264,145);g.setLineDash([]);
+  g.fillStyle='#0c8c8212';g.fillRect(193,20,71,125);
+  g=surface('asr',w,h);grid('#8062ba3b');
+  g.strokeStyle='#8a70de';g.lineWidth=1.6;g.setLineDash([4,4]);
+  g.beginPath();g.moveTo(83,80);g.bezierCurveTo(124,5,171,30,201,80);g.bezierCurveTo(248,164,290,133,323,80);g.stroke();
+  g.setLineDash([]);
+  for(const [i,x] of [76,200,324].entries()){
+    const y=83;
+    const size=i===1?52:40;
+    g.beginPath();g.roundRect(x-size,y-25,size*2,50,11);g.fillStyle=i===1?'#6644c8':'#ffffffed';g.fill();
+    g.strokeStyle='#ae92ec';g.lineWidth=1.2;g.stroke();
+    for(let j=-6;j<=6;j++){
+      const v=1+Math.abs(sin(j*2.78+i*2.41)*cos(.21*j))*14;
+      g.strokeStyle=i===1?'#ffffff':'#805dd6';g.lineCap='round';g.lineWidth=3;line(g,x+j*4.1,y-v,x+j*4.1,y+v);
+    }
+    if(i!==1){
+      g.strokeStyle='#7751cd';g.lineWidth=2;
+      const a=x+(i===0?50:-50),dir=i===0?1:-1;
+      line(g,a,y,a+dir*13,y);line(g,a+dir*9,y-4,a+dir*13,y);line(g,a+dir*9,y+4,a+dir*13,y);
+    }
+  }
+}
+function paint(){
+  $('theme').setAttribute('aria-pressed',String(isDark()));
+  portraitArt();projectArt();
+}
+$('theme').onclick=()=>{
+  root.dataset.theme=isDark()?'light':'dark';
+  try{localStorage.theme=root.dataset.theme}catch{}
+  paint();
+};
+paint();
+let resizeFrame;
+window.addEventListener('resize',()=>{
+  cancelAnimationFrame(resizeFrame);resizeFrame=requestAnimationFrame(paint);
+});
+</script>
+</body>
+</html>
